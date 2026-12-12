@@ -1,0 +1,8 @@
+{
+  "analysis": {
+    "energy_efficiency": {
+      "current_load_prediction": -0.00638,
+      "recommend_deep_sleep": true
+    }
+  }
+}
